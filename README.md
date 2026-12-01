@@ -1,206 +1,124 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,40:1e1b4b,80:312e81,100:4c1d95&height=220&section=header&text=Ouanes%20Med&fontSize=72&fontColor=f0f0ff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20·%20Systems%20Thinker%20·%20Builder&descSize=18&descAlignY=62&descColor=c4b5fd" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1f1f1f&height=180&section=header&text=OUANES%20MED&fontSize=54&fontColor=f5f5f5&fontAlignY=40&desc=Full-Stack%20%2F%20AI%20Enthusiast%20%2F%2F%202026&descSize=16&descAlignY=62&descColor=a3a3a3" alt="Ouanes Med" width="100%" />
 
-<br>
+### Building things that matter.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Building+platforms+that+solve+real+problems;Next.js+·+TypeScript+·+Flutter+·+PostgreSQL;CS+%40+Université+Chadli+Bendjedid+🇩🇿;Open+to+collaborations+%26+interesting+projects)](https://git.io/typing-svg)
+<a href="https://github.com/U00A"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=A3A3A3&center=true&vCenter=true&width=620&lines=Full-stack+developer+from+Algeria;Healthcare+%C2%B7+FinTech+%C2%B7+AI+%C2%B7+Systems;Code+that+solves+real+problems+for+real+people" alt="Typing SVG" /></a>
 
-<br>
+<br/>
 
-<!-- Snake Contribution Graph -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ouanes--dev.vercel.app-f5f5f5?style=for-the-badge&labelColor=0a0a0a)](https://ouanes-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ouanes--med-f5f5f5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a)](https://www.linkedin.com/in/ouanes-med-b46b62313/)
+[![X](https://img.shields.io/badge/X-@MedellelOu81359-f5f5f5?style=for-the-badge&logo=x&logoColor=white&labelColor=0a0a0a)](https://x.com/MedellelOu81359)
+[![Email](https://img.shields.io/badge/EMAIL-ouanesmedellel%40gmail.com-f5f5f5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a)](mailto:ouanesmedellel@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01 / WHO I AM`
 
-<table>
-<tr>
-<td width="55%" valign="top">
+I'm a full-stack developer from Algeria building real-world tools: healthcare platforms, mobile banking, AI recommendation engines and systems software. I care about code that works outside a demo.
 
-### Who Am I?
+I hold a Licence in Computer Science and I'm now a Master 1 student in Artificial Intelligence, still shipping production-grade projects. My stack spans **React, Next.js, Flutter, Python and C++**, and I focus on the full picture: architecture, UX, performance and reliability.
 
-🎓 &nbsp;**Computer Science Student** at Université Chadli Bendjedid  
-📍 &nbsp;El Kala, El Tarf, Algeria 🇩🇿  
-💡 &nbsp;Transforming complex problems into elegant, scalable solutions  
-💼 &nbsp;**Status:** Final year · Open to collaborations
+```text
+projects shipped   15+
+years coding       5+
+based in           Algeria
+open to            freelance · collaboration · consulting
+```
 
-<br>
+> **Philosophy:** *"Simplicity is the soul of efficiency."* Every project starts with a clear problem statement. I keep code maintainable, ship incrementally, and optimize only what the user will actually feel.
 
-### 🚀 What I'm Working On
-
-- 🌐 &nbsp;**Full-Stack** — Modern web apps with Next.js & React
-- 📱 &nbsp;**Mobile** — Cross-platform development with Flutter
-- ⚡ &nbsp;**Systems** — Low-level optimization with C/C++
-- 🐍 &nbsp;**Python** — Automation tools & data-driven apps
-- ☁️ &nbsp;**Learning** — AI/ML, Cloud Architecture, DevOps
-- 🔧 &nbsp;**Building** — CLI tools that boost developer productivity
-
-<br>
-
-> *"Great software is not just about writing code — it's about solving real problems elegantly and efficiently."*
-
-</td>
-<td width="45%" valign="top">
-
-### 📊 Quick Stats
-
-| | |
-|---|---|
-| 🎓 | Computer Science Student |
-| 🌍 | Algeria 🇩🇿 |
-| 💼 | Open for Collaborations |
-| 🔥 | Full-Stack & Systems Dev |
-| ⚡ | Problem-Solving & Optimization |
-| 🎨 | Clean Code Advocate |
-
-<br>
-
-### 🎯 Current Goals
-
-✅ &nbsp;Master System Design Patterns  
-✅ &nbsp;Build Production-Grade Applications  
-✅ &nbsp;Contribute to Open Source Projects  
-⏳ &nbsp;Learn Cloud Architecture (AWS / Azure)  
-⏳ &nbsp;Write Technical Articles  
-
-</td>
-</tr>
-</table>
+**Currently exploring:** LLM integration: agents with prompt chaining, RAG pipelines and tool-use patterns using OpenAI and LangChain.
 
 ---
 
-## Featured Projects
+## `02 / WHAT I'VE BUILT`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Featured
 
-### 🔧 PassToFix *(Graduation Project)*
-**Algerian electronics troubleshooting community**
+| Project | Domain | Year | Source |
+| :-- | :-- | :-: | :-: |
+| **SGMHA** *(graduation project)* | Community Q&A / Marketplace | 2026 | [`Fixit`](https://github.com/U00A/Fixit) |
+| **Blood Bank Management** | Healthcare / Full-Stack | 2026 | [`BBM`](https://github.com/U00A/BBM) |
+| **Mental Wellness Platform** | Clinical / Web | 2026 | [`Mental_Univ`](https://github.com/U00A/Mental_Univ) |
+| **Banking App** | FinTech / Mobile | 2025 | [`bankingapp`](https://github.com/U00A/bankingapp) |
+| **Virtual Stylist AI** | AI / Recommendation | 2025 | [`virtual-stylist-ai`](https://github.com/U00A/virtual-stylist-ai) |
+| **Social Media Analytics** | Analytics / Full-Stack | 2026 | [`socialtracker`](https://github.com/U00A/socialtracker) |
 
-Full-stack platform for diagnosing and repairing electronics — parts marketplace, storefront builder, and smart community feed targeting all 58 Algerian wilayas.
+> **[SGMHA](https://sgmha.vercel.app/)** (*Fix. Trade. Connect.*): my graduation project, an electronics repair platform for Algeria. Users post device problems and get expert answers, find spare parts in a marketplace across all 58 wilayas, and book consultations with verified technicians. *Next.js · TypeScript · Prisma · PostgreSQL*
 
-**Stack:** Next.js 16 · TypeScript · Prisma · PostgreSQL · NextAuth · Flutter  
-**Features:** Role system (Guest/Free/Pro/Business/Admin), installment payments, CometChat real-time, Cloudinary, GSAP/Framer Motion
+> **Blood Bank Management**: a multi-role healthcare platform for blood donations across Algeria, with real-time inventory, expiry alerts and trilingual RTL support. *React · TypeScript · PostgreSQL*
 
-`In Progress` · Full-stack + Mobile
+### More work
 
-</td>
-<td width="50%" valign="top">
+| Project | Domain | Year | Source |
+| :-- | :-- | :-: | :-: |
+| NeoShell | Systems / Terminal | 2025 | [`terminal`](https://github.com/U00A/terminal) |
+| OS Simulator | Web Operating System | 2025 | [`windows_literally`](https://github.com/U00A/windows_literally) |
+| YouTube Music Player | Audio Desktop | 2025 | [`YoutubeMusicPlayer`](https://github.com/U00A/YoutubeMusicPlayer) |
+| Stock Management | Inventory SaaS | 2024 | [`stock_managment`](https://github.com/U00A/stock_managment) |
+| Eye & Head Monitor | Computer Vision | 2025 | [`head_monitoring`](https://github.com/U00A/head_monitoring) |
+| Task Scheduler Pro | Productivity | 2025 | [`wakey_wakey`](https://github.com/U00A/wakey_wakey) |
 
-### 🩸 BBM — Blood Bank Management
-**Healthcare data management system**
-
-Management system for blood bank operations: donor tracking, blood type inventory, request fulfillment, and reporting dashboards.
-
-**Stack:** Web-based · Database-driven  
-`Deployed ✓`
-
-<br>
-
-### 🎓 Rahatek
-**University wellness platform**
-
-Student wellness app for Algerian university life — appointment booking, mental health resources, and campus support.
-
-**Stack:** University-focused · Mobile-first  
-`Deployed ✓`
-
-</td>
-</tr>
-</table>
+Full case studies live on the [portfolio](https://ouanes-dev.vercel.app/#work).
 
 ---
 
-## Tech Stack
+## `03 / WHAT I USE`
 
-**Languages**
+**Programming**
+<br/>
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,nodejs&theme=dark" alt="Programming" />
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=flat-square&logo=typescript&logoColor=818cf8)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=flat-square&logo=javascript&logoColor=fbbf24)
-![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square&logo=python&logoColor=60a5fa)
-![Dart](https://img.shields.io/badge/Dart-1e1b4b?style=flat-square&logo=dart&logoColor=38bdf8)
-![C++](https://img.shields.io/badge/C++-1e1b4b?style=flat-square&logo=cplusplus&logoColor=a78bfa)
-![Java](https://img.shields.io/badge/Java-1e1b4b?style=flat-square&logo=openjdk&logoColor=fb923c)
+**Low level**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs&theme=dark" alt="Low level" />
 
-**Frontend & Mobile**
+**Frameworks**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,bootstrap,express&theme=dark" alt="Frameworks" />
 
-![Next.js](https://img.shields.io/badge/Next.js-1e1b4b?style=flat-square&logo=nextdotjs&logoColor=e2e8f0)
-![React](https://img.shields.io/badge/React-1e1b4b?style=flat-square&logo=react&logoColor=38bdf8)
-![Flutter](https://img.shields.io/badge/Flutter-1e1b4b?style=flat-square&logo=flutter&logoColor=60a5fa)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-1e1b4b?style=flat-square&logo=tailwindcss&logoColor=34d399)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-1e1b4b?style=flat-square&logo=framer&logoColor=c084fc)
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,docker,webpack,jest,figma&theme=dark" alt="Tools" />
 
-**Backend & Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-1e1b4b?style=flat-square&logo=nodedotjs&logoColor=4ade80)
-![Prisma](https://img.shields.io/badge/Prisma-1e1b4b?style=flat-square&logo=prisma&logoColor=a5b4fc)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat-square&logo=postgresql&logoColor=60a5fa)
-![MongoDB](https://img.shields.io/badge/MongoDB-1e1b4b?style=flat-square&logo=mongodb&logoColor=4ade80)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-1e1b4b?style=flat-square&logo=git&logoColor=fb923c)
-![Docker](https://img.shields.io/badge/Docker-1e1b4b?style=flat-square&logo=docker&logoColor=38bdf8)
-![Linux](https://img.shields.io/badge/Linux-1e1b4b?style=flat-square&logo=linux&logoColor=fbbf24)
-![Figma](https://img.shields.io/badge/Figma-1e1b4b?style=flat-square&logo=figma&logoColor=f87171)
-![VS Code](https://img.shields.io/badge/VS_Code-1e1b4b?style=flat-square&logo=visualstudiocode&logoColor=60a5fa)
+**AI & data**
+<br/>
+<img src="https://skillicons.dev/icons?i=opencv,tensorflow,mongodb,postgres,firebase&theme=dark" alt="AI and data" />
 
 ---
 
-## GitHub Analytics
+## `04 / GITHUB STATS`
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=U00A&show_icons=true&theme=transparent&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&icon_color=818cf8&text_color=c4b5fd&include_all_commits=true&count_private=true" />
-</td>
-<td align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=U00A&theme=transparent&hide_border=true&background=0d0d1a&stroke=a78bfa&ring=818cf8&fire=fb923c&currStreakLabel=c4b5fd&sideLabels=c4b5fd&dates=7c3aed" />
-</td>
-</tr>
-</table>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=U00A&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=f5f5f5&text_color=a3a3a3&icon_color=f5f5f5&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=U00A&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=f5f5f5&text_color=a3a3a3" alt="Top languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=U00A&layout=compact&theme=transparent&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=c4b5fd&langs_count=8" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=U00A&bg_color=0d0d1a&color=a78bfa&line=818cf8&point=fb923c&area=true&area_color=312e81&hide_border=true&custom_title=Contribution+Activity" width="96%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=U00A&theme=dracula&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=6" width="96%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=U00A&hide_border=true&background=0a0a0a&stroke=333333&ring=f5f5f5&fire=f5f5f5&currStreakLabel=a3a3a3&sideLabels=a3a3a3&currStreakNum=f5f5f5&sideNums=f5f5f5&dates=737373" alt="Contribution streak" />
 
 </div>
 
 ---
 
-## Let's Connect
+## `05 / GET IN TOUCH`
+
+Whether you have a project, a question, or just want to connect, I'm usually a message away.
+
+**Open to:** web development · mobile apps · UI/UX · backend & APIs · consulting
+
+📬 [ouanesmedellel@gmail.com](mailto:ouanesmedellel@gmail.com) &nbsp;·&nbsp; 🌐 [ouanes-dev.vercel.app](https://ouanes-dev.vercel.app/)
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ouanes--dev.vercel.app-1e1b4b?style=for-the-badge&logo=vercel&logoColor=a78bfa)](https://ouanes-dev.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ouanes--med-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=818cf8)](https://www.linkedin.com/in/ouanes-med-b46b62313/)
-[![Email](https://img.shields.io/badge/Email-ouanesmedellel@gmail.com-1e1b4b?style=for-the-badge&logo=gmail&logoColor=f87171)](mailto:ouanesmedellel@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-U00A-1e1b4b?style=for-the-badge&logo=github&logoColor=c4b5fd)](https://github.com/U00A)
-[![Twitter](https://img.shields.io/badge/Twitter-@MedellelOu81359-1e1b4b?style=for-the-badge&logo=x&logoColor=38bdf8)](https://x.com/MedellelOu81359)
+<br/>
 
-<br>
+*Dear tomorrow, keep building software that solves real problems for real people, not just demos.*
 
-**GMT+1 · Algeria 🇩🇿 · Open to remote collaboration**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:0a0a0a&height=100&section=footer" width="100%" alt="" />
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=U00A&color=a78bfa&style=flat-square&label=profile+views" />
-
-</div>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,40:312e81,80:1e1b4b,100:0d0d1a&height=120&section=footer" />
 </div>
